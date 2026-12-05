@@ -3,7 +3,8 @@
 [include]
 files = [
   "/usr/share/umbriel/effects/border/pulse/effect.toml",
-  "/usr/share/umbriel/effects/cursor/trail/effect.toml",
+  "/usr/share/umbriel/effects/border/audio/effect.toml",
+  # "/usr/share/umbriel/effects/cursor/trail/effect.toml",
   "monitors.toml",
 ]
 
@@ -86,7 +87,7 @@ selection = "unused_first" # or round_robin, random
 
 [effects]
 border = "pulse"
-cursor = "trail"
+# cursor = "trail"
 border_unfocused = true
 
 # ==============================================================================
@@ -230,8 +231,8 @@ hover_raises = false     # Hover focuses only; clicks and keybinds raise.
 # their most recently focused row when focus leaves and later returns.
 # https://docs.noctalia.dev/umbriel/layout/
 [layout]
-mode = "scrolling"                        # "scrolling", "dwindle", "master", or "stacking".
-extent_presets = [0.333, 0.5, 0.667, 1.0]
+mode = "scrolling"                # "scrolling", "dwindle", "master", or "stacking".
+extent_presets = [0.5, 0.75, 1.0]
 
 # What a tiled or stacking window's own maximize button does: "column" uses
 # normal layout maximize; "edges" fills the usable area without struts, gaps,
@@ -243,7 +244,7 @@ extent_presets = [0.333, 0.5, 0.667, 1.0]
 
 [layout.scrolling]
 center_underfull_strip = false
-default_extent_fraction = 0.5
+default_extent_fraction = 0.75
 # Center the window picked in the overview, as column-center would.
 # center_on_overview_select = true
 
