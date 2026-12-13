@@ -1,0 +1,405 @@
+config_version = 20
+
+[audio]
+spectrum_frame_rate = 100
+
+[bar.default]
+background_opacity = 0.5
+center = ["group:g4"]
+end = ["group:g3"]
+font_family = "JetBrainsMono Nerd Font Mono"
+layer = "auto"
+margin_ends = 10
+padding = 10
+radius = 5
+radius_top_left = 9
+start = ["group:g2", "group:g1", "spacer_3"]
+
+[[bar.default.capsule_group]]
+accordion = false
+accordion_direction = "end"
+border_width = 1.0
+enabled = true
+fill = "surface_container"
+id = "g1"
+members = [
+  "temp",
+  "wallhaven",
+  "wallpaper",
+  "caffeine",
+  "nightlight",
+  "spacer_4",
+  "bar",
+  "widget",
+]
+opacity = 1.0
+padding = 8.0
+widget_spacing = 20
+
+[[bar.default.capsule_group]]
+accordion = false
+accordion_direction = "end"
+border_width = 1.0
+enabled = true
+fill = "surface_container"
+id = "g2"
+members = ["launcher", "workspaces", "spacer_2"]
+opacity = 1.0
+padding = 6.0
+
+[[bar.default.capsule_group]]
+accordion = false
+accordion_direction = "end"
+border_width = 1.0
+enabled = true
+fill = "surface_container"
+id = "g3"
+members = [
+  "media",
+  "tray",
+  "notifications",
+  "clipboard",
+  "network",
+  "bluetooth",
+  "volume",
+  "brightness",
+  "battery",
+  "session",
+]
+opacity = 1.0
+padding = 10.0
+
+[[bar.default.capsule_group]]
+accordion = false
+accordion_direction = "end"
+border_width = 1.0
+enabled = true
+fill = "surface_container"
+id = "g4"
+members = ["clock", "spacer_5", "control-center", "spacer_6", "keyboard_layout"]
+opacity = 1.0
+padding = 10.0
+
+[battery.device."/org/freedesktop/UPower/devices/headset_dev_E8_9E_13_FB_3E_E3"]
+warning_threshold = 10
+
+[brightness]
+enable_ddcutil = true
+enable_scheduled_brightness = true
+scheduled_night_brightness = 0.51999998837709427
+sync_all_monitors = true
+
+[control_center.media]
+show_visualizer = false
+
+[desktop_widgets]
+enabled = false
+schema_version = 2
+widget_order = ["desktop-widget-0000000000000002"]
+
+[desktop_widgets.grid]
+cell_size = 8
+major_interval = 4
+visible = true
+
+[desktop_widgets.widget.desktop-widget-0000000000000002]
+box_height = 432.0
+box_width = 864.0
+cx = 873.0
+cy = 545.5
+output = "eDP-1"
+placement_height = 1090.0
+placement_width = 1745.0
+rotation = 0.0
+type = "fancy_audio_visualizer"
+
+[desktop_widgets.widget.desktop-widget-0000000000000002.settings]
+background = false
+bloom_intensity = 0.45000000000000001
+inner_diameter = 0.65
+sensitivity = 1.3999999999999999
+visualization_mode = "wave"
+wave_thickness = 0.5
+
+[dock]
+background_opacity = 0.8
+icon_size = 30
+launcher_position = "end"
+position = "left"
+radius = 10
+reserve_space = false
+smart_auto_hide = true
+
+[idle]
+behavior_order = ["lock", "screen-off", "lock-and-suspend"]
+
+[idle.behavior.lock]
+action = "lock"
+enabled = true
+timeout = 600.0
+
+[idle.behavior.lock-and-suspend]
+action = "lock_and_suspend"
+enabled = true
+timeout = 900.0
+
+[idle.behavior.screen-off]
+action = "screen_off"
+enabled = true
+timeout = 660.0
+
+[lockscreen]
+fingerprint = false
+
+[lockscreen_widgets]
+enabled = false
+schema_version = 2
+widget_order = [
+  "lockscreen-login-box@eDP-2",
+  "lockscreen-login-box@DP-1",
+  "lockscreen-login-box@eDP-1",
+  "lockscreen-login-box@DP-2",
+]
+
+[lockscreen_widgets.grid]
+cell_size = 16
+major_interval = 4
+visible = true
+
+[lockscreen_widgets.widget."lockscreen-login-box@DP-1"]
+box_height = 196.0
+box_width = 810.0
+cx = 960.0
+cy = 898.0
+output = "DP-1"
+placement_height = 1080.0
+placement_width = 1920.0
+rotation = 0.0
+type = "login_box"
+
+[lockscreen_widgets.widget."lockscreen-login-box@DP-1".settings]
+background_color = "surface_container"
+background_opacity = 0.88
+background_radius = 12.0
+center_password_text = false
+input_opacity = 1.0
+input_radius = 6.0
+layout = "regular"
+show_caps_lock = true
+show_keyboard_layout = true
+show_login_button = true
+show_media = true
+show_media_controls = true
+show_password_reveal = true
+show_session_buttons = true
+show_unlock_hint = true
+show_weather = true
+
+[lockscreen_widgets.widget."lockscreen-login-box@DP-2"]
+box_height = 196.0
+box_width = 810.0
+cx = 960.0
+cy = 898.0
+output = "DP-2"
+placement_height = 1080.0
+placement_width = 1920.0
+rotation = 0.0
+type = "login_box"
+
+[lockscreen_widgets.widget."lockscreen-login-box@DP-2".settings]
+background_color = "surface_container"
+background_opacity = 0.88
+background_radius = 12.0
+center_password_text = false
+input_opacity = 1.0
+input_radius = 6.0
+layout = "regular"
+show_caps_lock = true
+show_keyboard_layout = true
+show_login_button = true
+show_media = true
+show_media_controls = true
+show_password_reveal = true
+show_session_buttons = true
+show_unlock_hint = true
+show_weather = true
+
+[lockscreen_widgets.widget."lockscreen-login-box@eDP-1"]
+box_height = 196.0
+box_width = 810.0
+cx = 873.0
+cy = 908.00006103515625
+output = "eDP-1"
+placement_height = 1090.0
+placement_width = 1745.0
+rotation = 0.0
+type = "login_box"
+
+[lockscreen_widgets.widget."lockscreen-login-box@eDP-1".settings]
+background_color = "surface_container"
+background_opacity = 0.88
+background_radius = 12.0
+center_password_text = false
+input_opacity = 1.0
+input_radius = 6.0
+layout = "regular"
+show_caps_lock = true
+show_keyboard_layout = true
+show_login_button = true
+show_media = true
+show_media_controls = true
+show_password_reveal = true
+show_session_buttons = true
+show_unlock_hint = true
+show_weather = true
+
+[lockscreen_widgets.widget."lockscreen-login-box@eDP-2"]
+box_height = 196.0
+box_width = 810.0
+cx = 960.0
+cy = 1018.0
+output = "eDP-2"
+placement_height = 1200.0
+placement_width = 1920.0
+rotation = 0.0
+type = "login_box"
+
+[lockscreen_widgets.widget."lockscreen-login-box@eDP-2".settings]
+background_color = "surface_container"
+background_opacity = 0.88
+background_radius = 12.0
+center_password_text = false
+input_opacity = 1.0
+input_radius = 6.0
+layout = "regular"
+show_caps_lock = true
+show_keyboard_layout = true
+show_login_button = true
+show_media = true
+show_media_controls = true
+show_password_reveal = true
+show_session_buttons = true
+show_unlock_hint = true
+show_weather = true
+
+[plugin_settings."barrulus/umbriel-shaders"]
+shaders_layer = "overlay"
+shaders_open_near_click = true
+
+[plugins]
+auto_update = "none"
+enabled = ["noctalia/wallhaven", "vn1k/cursor", "noctalia/umbriel-companion"]
+
+[shell]
+corner_radius_scale = 1.0500000156462193
+font_family = "JetBrainsMono Nerd Font"
+polkit_agent = true
+screen_time_enabled = true
+settings_window_translucent = true
+show_close_buttons = false
+show_location = false
+umbriel_audio_provider_enabled = true
+
+[shell.animation]
+speed = 0.70000001043081284
+
+[shell.panel]
+border_color = "on_surface"
+transparency_mode = "soft"
+
+[shell.screenshot]
+annotate = true
+
+[shell.window_switcher]
+style = "compact"
+
+[system.monitor]
+cpu_poll_seconds = 5
+cpu_temp_activity_threshold = 61
+disk_poll_seconds = 20
+memory_poll_seconds = 5
+network_poll_seconds = 5
+
+[theme]
+builtin = "Noctalia"
+community_palette = "Nord Aurora"
+mode = "dark"
+pure_black_dark = true
+shell_mode = "dark"
+source = "wallpaper"
+wallpaper_scheme = "m3-content"
+
+[theme.templates]
+builtin_ids = [
+  "btop",
+  "foot",
+  "gtk3",
+  "gtk4",
+  "helix",
+  "kitty",
+  "luciole",
+  "qt",
+  "umbriel",
+]
+community_ids = ["zen-browser"]
+
+[wallpaper]
+fill_color = "primary"
+
+[wallpaper.automation]
+order = "alphabetical"
+
+[wallpaper.default]
+path = "/home/unitone/Pictures/qno0lfh5cn3i1.png"
+
+[wallpaper.last]
+path = "/home/unitone/Pictures/qno0lfh5cn3i1.png"
+
+[wallpaper.monitors.DP-1]
+path = "/home/unitone/Pictures/japan-background-digital-art.jpg"
+
+[wallpaper.monitors.DP-2]
+path = "/home/unitone/Pictures/qno0lfh5cn3i1.png"
+
+[wallpaper.monitors.eDP-1]
+path = "/home/unitone/Pictures/japan-background-digital-art.jpg"
+
+[wallpaper.monitors.eDP-2]
+path = "/home/unitone/Pictures/qno0lfh5cn3i1.png"
+
+[weather]
+enabled = false
+
+[widget.audio_visualizer]
+centered = false
+show_wave = true
+width = 640
+
+[widget.bar]
+type = "noctalia/umbriel-companion:bar"
+
+[widget.clock]
+capsule = true
+
+[widget.spacer_2]
+type = "spacer"
+
+[widget.spacer_3]
+expand = true
+type = "spacer"
+
+[widget.spacer_4]
+length = 40
+type = "spacer"
+
+[widget.spacer_5]
+type = "spacer"
+
+[widget.spacer_6]
+type = "spacer"
+
+[widget.wallhaven]
+type = "noctalia/wallhaven:wallhaven"
+
+[widget.widget]
+type = "vn1k/cursor:widget"
